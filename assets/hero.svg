@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
-  <title id="title">Zhiqiang Wang — LLM Inference and GPU Systems</title>
+  <title id="title">LLM Inference Systems</title>
   <desc id="description">Dark blue banner with a subtle computational grid and cyan accents.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
@@ -25,10 +25,9 @@
     <circle cx="970" cy="105" r="5" fill="#44d7d0"/>
     <circle cx="1000" cy="185" r="5" fill="#78a9ff"/>
     <circle cx="1115" cy="185" r="5" fill="#78a9ff"/>
-    <rect x="66" y="62" width="52" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="66" y="121" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="1.5">ZHIQIANG WANG</text>
-    <text x="68" y="169" fill="#6de1da" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" letter-spacing="2.3">LLM INFERENCE / GPU SYSTEMS</text>
-    <text x="68" y="224" fill="#b4c7d8" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.2">CUDA KERNELS   ·   PERFORMANCE PROFILING   ·   REPRODUCIBLE EXPERIMENTS</text>
-    <rect x="66" y="249" width="1068" height="1" fill="#d2e5f4" opacity="0.18"/>
+    <rect x="66" y="78" width="52" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="66" y="144" fill="#f3f8ff" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" letter-spacing="1.5">LLM INFERENCE SYSTEMS</text>
+    <text x="68" y="190" fill="#6de1da" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="0.8">HETEROGENEOUS COMPUTING · CUDA · ASCEND · PERFORMANCE OPTIMIZATION</text>
+    <rect x="66" y="226" width="1068" height="1" fill="#d2e5f4" opacity="0.18"/>
   </g>
 </svg>
